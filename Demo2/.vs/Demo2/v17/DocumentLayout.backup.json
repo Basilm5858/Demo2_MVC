@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\views\\menuitem\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:views\\menuitem\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\controllers\\menuitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:controllers\\menuitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\menuitemrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\menuitemrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\imenuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\imenuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\views\\menuitem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:views\\menuitem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\menuitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\menuitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\models\\my_appcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:models\\my_appcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|c:\\users\\basel.muhammed\\source\\repos\\demo2\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{516F806D-5F93-4FEE-8DB9-9326E2011968}|Demo2.csproj|solutionrelative:views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T11:13:02.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T11:05:56.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:03:00.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\OrderRepo.cs",
+              "RelativeDocumentMoniker": "Models\\OrderRepo.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\OrderRepo.cs",
+              "RelativeToolTip": "Models\\OrderRepo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:57:45.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IOrder.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\IOrder.cs",
+              "RelativeDocumentMoniker": "Models\\IOrder.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\IOrder.cs",
+              "RelativeToolTip": "Models\\IOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:56:43.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\MenuItem\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\MenuItem\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\MenuItem\\Create.cshtml*",
+              "RelativeToolTip": "Views\\MenuItem\\Create.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T10:50:39.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\MenuItem\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\MenuItem\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\MenuItem\\Index.cshtml",
+              "RelativeToolTip": "Views\\MenuItem\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T10:37:50.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuItemController.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Controllers\\MenuItemController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MenuItemController.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Controllers\\MenuItemController.cs",
+              "RelativeToolTip": "Controllers\\MenuItemController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwB8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:25:03.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MenuItemRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\MenuItemRepo.cs",
+              "RelativeDocumentMoniker": "Models\\MenuItemRepo.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\MenuItemRepo.cs",
+              "RelativeToolTip": "Models\\MenuItemRepo.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:18:44.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IMenuItem.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\IMenuItem.cs",
+              "RelativeDocumentMoniker": "Models\\IMenuItem.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\IMenuItem.cs",
+              "RelativeToolTip": "Models\\IMenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:15:58.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MenuItemVM.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\MenuItemVM.cs",
+              "RelativeDocumentMoniker": "Models\\MenuItemVM.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\MenuItemVM.cs",
+              "RelativeToolTip": "Models\\MenuItemVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:13:38.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "My_AppContext.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\My_AppContext.cs",
+              "RelativeDocumentMoniker": "Models\\My_AppContext.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\My_AppContext.cs",
+              "RelativeToolTip": "Models\\My_AppContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:04:37.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:04:17.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T10:02:02.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T10:00:32.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Create.cshtml*",
+              "RelativeToolTip": "Views\\Category\\Create.cshtml*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T09:59:35.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Details.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Details.cshtml",
+              "RelativeToolTip": "Views\\Category\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T09:58:53.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T09:57:45.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:54:09.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CategoryRepo.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\CategoryRepo.cs",
+              "RelativeDocumentMoniker": "Models\\CategoryRepo.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\CategoryRepo.cs",
+              "RelativeToolTip": "Models\\CategoryRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:49:18.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ICategory.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\ICategory.cs",
+              "RelativeDocumentMoniker": "Models\\ICategory.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\ICategory.cs",
+              "RelativeToolTip": "Models\\ICategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:48:03.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderVM.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\OrderVM.cs",
+              "RelativeDocumentMoniker": "Models\\OrderVM.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\OrderVM.cs",
+              "RelativeToolTip": "Models\\OrderVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:35:56.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:31:27.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\MenuItem.cs",
+              "RelativeDocumentMoniker": "Models\\MenuItem.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\MenuItem.cs",
+              "RelativeToolTip": "Models\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:30:04.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\basel.muhammed\\source\\repos\\Demo2\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:28:44.526Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
